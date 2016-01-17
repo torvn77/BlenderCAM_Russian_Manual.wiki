@@ -1,7 +1,7 @@
 * [Оглавление](home)  
 * [Термины и концептуальное описание BlenderCAM](Термины-и-концептуальное-описание-BlenderCAM)  
-* ![Установка BlenderCAM](Установка-blendercam)  
-* ![Установка библиотеки OpenCAMLib и включение её использования в BlenderCAM](Установка-библиотеки-OpenCAMLib-и-включение-её-использования-в-BlenderCAM)  
+* анг[Установка BlenderCAM](Установка-blendercam)  
+* анг[Установка библиотеки OpenCAMLib и включение её использования в BlenderCAM](Установка-библиотеки-OpenCAMLib-и-включение-её-использования-в-BlenderCAM)  
 * Интефейс BlenderCAM  
   * [Общее описание интерфейса](Общее-описание-интерфейса)  
     * (**n**)  
@@ -21,7 +21,7 @@
     * [Spiral](Выбор-стратегии-и-настройки-параметров-операции#spiral)  
     * [Medial axis](Выбор-стратегии-и-настройки-параметров-операции#medial-axis)  
     * [Waterline](Выбор-стратегии-и-настройки-параметров-операции#waterline)  
-  * !Инструменты BlenderCAM  
+  * (анг)Инструменты BlenderCAM  
     * [Общие сведения](Инструменты-BlenderCAM#Общие-сведения)
     * [View Tool Shelf](Инструменты-BlenderCAM#view-tool-shelf)  
     * [View Blendercam Tools](Инструменты-BlenderCAM#view-blendercam-tools)  
@@ -37,7 +37,7 @@
  (**Секция** CAM operation)  
     * [Сообщения и информация о вычисленных траекториях](Сообщения и информация о вычисленных траекториях)  
  (**Секция** CAM info & warning)  
-    * ![Позиционирование модели и задание размеров и формы заготовки](Позиционирование-модели-и-задание-размеров-и-формы-заготовки)  
+    * анг[Позиционирование модели и задание размеров и формы заготовки](Позиционирование-модели-и-задание-размеров-и-формы-заготовки)  
  (**Секция** CAM Material size and position)  
     * [Выбор стратегии и настройки параметров операции](Выбор-стратегии-и-настройки-параметров-операции)  
  (**Секция** CAM operation setup)  
@@ -53,7 +53,7 @@
  (**Секция** CAM Cutter)  
     * [Настройка параметров станка](Настройка-параметров-станка)  
  (**Секция** CAM Machine)  
-    * ![pack curves on sheet](pack-curves-on-sheet)  
+    * анг[pack curves on sheet](pack-curves-on-sheet)  
  (**Секция** Pack curves on sheet)  
-    * ![slice model to plywood sheets](slice-model-to-plywood-sheets)  
+    * анг[slice model to plywood sheets](slice-model-to-plywood-sheets)  
  (**Секция** Slice model to plywood sheets)  
