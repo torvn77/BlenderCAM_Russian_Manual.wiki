@@ -1,6 +1,11 @@
-Using Blendercam from github is a great way to try out the newest features and fixes.  The latest build (dailybuild) of Blender can be used with the latest Master branch of Blendercam and then you can live on the bleeding edge.
-
-The easiest way to install is not to install but tell Blender where to find the add-on.  This way you don't have to worry about copying/moving files around.  You can keep Blendercam source files separate from Blender if using source control ie git for developement and still easily test your changes in Blender.
+Blendercam в гит репозитории содержит самые последние возможности и находящийся в разработке функционал.
+Предполагается, что вы используете его совместно с последними версими 3D редактора Blender.
+ 
+Самым простым способом установки BlenderCAM является помещение её в папку(директорию) 
+прописанную в Blender как папака для пользовательских скриптов.
+Это позволяет избегать дополнительных действий по интеграции CAM в Blender и позволяет 
+приступить к использованию сразу после синхронизации с GitHub, 
+а также выполнить её повторно в удобный момент времени. (Но лично я просто предпочту снести папку и закачать BlenderCaM заново)
 
 * [Зависимости BlenderCAM](#dependencies)
 * [Получение из репозитария исходных кодов BlenderCAM](#get-blendercam-source-code)
@@ -8,19 +13,18 @@ The easiest way to install is not to install but tell Blender where to find the 
 * [Активация BlenderCAM в списке аддоно Blender'a](#enable-blendercam-add-on)
 * [Обновление BlenderCAM](#updating-blendercam)
 
-## Dependencies
-* Blendercam requires Shapely to be installed to the site packages of Blender Python.
+## Требуемые для работы программы и библиотеки(Dependencies)
+* Python версия Shapely.
 
 ## Get Blendercam source code
-* The first step is to get the source code from the github repository.
-  * Make a parent directory where blendercam from github will reside
-  * Assuming that Git is installed on your machine, at the command prompt change into the directory where blendercam will be and then type:
-
-  * `git clone https://github.com/vilemnovak/blendercam.git`
-
-  * ![git clone](https://cloud.githubusercontent.com/assets/648108/12068782/8942a84a-afeb-11e5-86c4-31a60475fd27.png)
-
-  * git will make a subdirectory called blendercam in the current directory and then download the most recent version of blendercam on github.
+* Первым делом надо получить актуальные исходники из github
+  * Создайте директорию(папку) в которой будет размещена директория со скаченными из github исходниками
+`mkdir Git`
+  * Перейдите в эту директорию
+ `cd Git`
+  * Выполните операцию клонирования git репозитория
+ `git clone https://github.com/vilemnovak/blendercam.git`
+  * В процессе работы будет создана директория(папка) c названием состоящим из имени репозитория и текущей ветки разработки(branch)
 
 ## Setup Blender scripts alternate file path
 * The second step is to tell blender to also search an alternate path for add-ons.  When blender starts up it will search its own paths for add-ons and will also search the alternate path that you add.  This way an external source add-on can be used in Blender.
