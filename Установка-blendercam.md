@@ -16,15 +16,15 @@ Blendercam в гит репозитории содержит самые посл
 ## Требуемые для работы программы и библиотеки(Dependencies)
 * Python версия Shapely.
 
-## Get Blendercam source code
-* Первым делом надо получить актуальные исходники из github
-  * Создайте директорию(папку) в которой будет размещена директория со скаченными из github исходниками
-`mkdir Git`
-  * Перейдите в эту директорию
- `cd Git`
-  * Выполните операцию клонирования git репозитория
- `git clone https://github.com/vilemnovak/blendercam.git`
-  * В процессе работы будет создана директория(папка) c названием состоящим из имени репозитория и текущей ветки разработки(branch)
+## Get Blendercam source code  
+* Первым делом надо получить актуальные исходники из github  
+  * Создайте директорию(папку) в которой будет размещена директория со скаченными из github исходниками  
+`mkdir Git`  
+  * Перейдите в эту директорию  
+ `cd Git`  
+  * Выполните операцию клонирования git репозитория  
+ `git clone https://github.com/vilemnovak/blendercam.git`  
+  * В процессе работы будет создана директория(папка) c названием состоящим из имени репозитория и текущей ветки разработки(branch)  
 
 ## Setup Blender scripts alternate file path
 * The second step is to tell blender to also search an alternate path for add-ons.  When blender starts up it will search its own paths for add-ons and will also search the alternate path that you add.  This way an external source add-on can be used in Blender.
