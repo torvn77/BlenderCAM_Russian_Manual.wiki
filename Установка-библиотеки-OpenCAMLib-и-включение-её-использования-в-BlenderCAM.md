@@ -1,7 +1,10 @@
-Using BlenderCAM with OpenCAMLib
-OpenCAMLib is an opensource CAM library created by Anders Wallin. It offers high quality waterline generation and drop cutter sampling algorithms. For drop cutter algorithms it's more reliable than Bullet Physics(Blenders builtin collision detection library) and offers better performance (up to 30 times faster than regular algorithm on 24-core machine).
 
-To use OpenCAMLib with BlenderCAM, it needs to be built from source and installed for python2.7 available from executable path.
+Используя BlenderCAM с OpenCAMLib
+OpenCAMLib является написанной Anders Wallin библиотекой с открытым исходным кодом. 
+Он предлагает высокое качество ватерлинии поколения и отбрасывания резца выборки алгоритмов. 
+Для отбрасывания резца алгоритмы это надежнее, чем Bullet Physics(Блендеры встроенные библиотеки обнаружения столкновений) и предлагает более высокую производительность (до 30 раз быстрее обычнго алгоритма на 24-ядерный компьютере).
+
+Для работы BlenderCAM с библиотекой OpenCAMLib она должна быть установлена из исходников и должен быть установлен Python 2.7   
 
 Building from source on Debian GNU/Linux (probably also Ubuntu):
 
