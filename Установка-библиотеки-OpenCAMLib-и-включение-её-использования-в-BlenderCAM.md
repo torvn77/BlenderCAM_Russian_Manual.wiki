@@ -6,24 +6,24 @@ OpenCAMLib является написанной Anders Wallin библиоте�
 
 Для работы BlenderCAM с библиотекой OpenCAMLib она должна быть установлена из исходников и должен быть установлен Python 2.7   
 
-Building from source on Debian GNU/Linux (probably also Ubuntu):
+Установка из исходников для Debian GNU/Linux (возможно так же и Ubuntu):
 
-Install dependecies:
+Установка зависимостей:
 
     sudo aptitude install libboost-dev libomp-dev libpython-dev python-dev python-vtk6 g++ cmake
 
-Get newest OpenCAMLib from repository(this version is patched for VTK6 compatibility):
+Получение последней версии из git репозитория версии OpenCAMLib совместимой с VTK6 :  
 
     git clone https://github.com/ksuprynowicz/opencamlib.git
 
-Configure and compile:
+Конфигурирование и компиляция:
 
     mkdir opencamlib/build
     cd opencamlib/build
     cmake ..
     make
 
-Install (by default in /usr/local):
+Установка (По умолчанию в /usr/local):
 
     sudo make install
 
