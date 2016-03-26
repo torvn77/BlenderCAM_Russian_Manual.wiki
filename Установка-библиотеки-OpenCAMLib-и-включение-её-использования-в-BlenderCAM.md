@@ -25,5 +25,4 @@ OpenCAMLib является написанной Anders Wallin библиоте�
 
     sudo make install
 
-To use OpenCAMLib waterlines, select "Show experimental features" in Blender User Preferences / Addons / CAM - gcode generation tools. Then select Waterline strategy and "Use OpenCAMLib". Current version lacks dialog for waterline resolution and automatic determination of cutter length, those can be adjusted in "scripts/addons/cam/opencamlib/oclWaterline.py" file.
-For "parallel" strategy and other drop cutter sampling operations select both "Use exact mode" and "Use OpenCAMLib".
+Для активации установленноq библиотеки активируйте чекбокс "Use OpenCAMLib" в секции "CAM optimisation"
