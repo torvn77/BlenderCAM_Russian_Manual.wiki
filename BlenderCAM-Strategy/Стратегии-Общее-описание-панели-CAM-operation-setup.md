@@ -21,19 +21,20 @@
     * [Стратегия "Medial axis"](Стратегия-Medial-axis)  
     * [Стратегия "Waterline"](Стратегия-Waterline)  
 
-* **distance between toolpaths**  - Шаг фрезерования или растояние между соседними траекториями(toolpath).  
-* **distance along toolpaths**  - Минимальная длинна сегмента траектории. 
+*Параметры общие для различных стратегий
+  * **distance between toolpaths**  - Шаг фрезерования или растояние между соседними траекториями(toolpath).  
+  * **distance along toolpaths**  - Минимальная длинна сегмента траектории. 
 не делайте этот параметр слишком маленьким, так как его уменьшение приводит к росту времени вычеслений и потребления памяти, вплоть до "краха" blender'a.
-* **angle of paths** - Угол меду траеториями созданными стратегиями "**parallel**" и "**cross**" и осью X в проекции на плоскость XY.  
+  * **angle of paths** - Угол меду траеториями созданными стратегиями "**parallel**" и "**cross**" и осью X в проекции на плоскость XY.  
 Обратите внимание на то, что поворот на 90 градусов приведёт к такому же результату, как и замена осей X и Y местами.  
-* **Inverse milling** - used if you want to mill a form directly from positive of the object.  
+  * **Inverse milling** - used if you want to mill a form directly from positive of the object.  
 Does not work in exact mode. only works for 3 axis strategies.  
-* **Skin** - припуск материала для финишной обработки(конкретно в этой операции или вообще?).  
-* **Use Array** - массив,херня какая то непонятная  
-  * **X count**  
-  * **X distance**  
-  * **Y count**  
-  * **Y distance**  
+  * **Skin** - припуск материала для финишной обработки(конкретно в этой операции или вообще?).  
+  * **Use Array** - массив,херня какая то непонятная  
+    * **X count**  
+    * **X distance**  
+    * **Y count**  
+    * **Y distance**  
 
 ### Этот параметр был в мануальнике, но его в самом Blendercam он мне не попадался, что с ним делать пока не знаю.
 Этой опции ни в одной стратегии нет: **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material,  
