@@ -21,7 +21,7 @@
     * [Стратегия "Medial axis"](Стратегия-Medial-axis)  
     * [Стратегия "Waterline"](Стратегия-Waterline)  
 
-*Параметры общие для различных стратегий
+### Параметры общие для различных стратегий
   * **distance between toolpaths**  - Шаг фрезерования или растояние между соседними траекториями(toolpath).  
   * **distance along toolpaths**  - Минимальная длинна сегмента траектории. 
 не делайте этот параметр слишком маленьким, так как его уменьшение приводит к росту времени вычеслений и потребления памяти, вплоть до "краха" blender'a.
@@ -30,11 +30,12 @@
   * **Inverse milling** - used if you want to mill a form directly from positive of the object.  
 Does not work in exact mode. only works for 3 axis strategies.  
   * **Skin** - припуск материала для финишной обработки(конкретно в этой операции или вообще?).  
-  * **Use Array** - массив,херня какая то непонятная  
-    * **X count**  
-    * **X distance**  
-    * **Y count**  
-    * **Y distance**  
+  * **Use Array** - Позволяет один и тот же элемент "размножить" на один лист и сгенерировать код сразу для изготовления нескольких деталей за один раз.
+Детали размещаются в виде таблицы с указанным в параметрах числом строк и столбцов.
+    * **X count** Число столбцов
+    * **Y count** Число строк
+    * **X distance** расстояние между центрами деталей по X
+    * **Y distance** расстояние между центрами деталей по X
 
 ### Этот параметр был в мануальнике, но его в самом Blendercam он мне не попадался, что с ним делать пока не знаю.
 Этой опции ни в одной стратегии нет: **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material,  
