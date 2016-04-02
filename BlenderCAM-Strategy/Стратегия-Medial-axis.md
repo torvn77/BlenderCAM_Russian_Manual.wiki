@@ -8,5 +8,5 @@ Works great for lettering, calligraphy and chip carving.
 Use a v-bit, ball, or round nose cutter.)  
 * **Long vector threshold** - ?  
 * **Fine subdivision** - ?  
-* Значение опций "**Skin**" "**Use Array**" находятся в в соответсвующем [разделе](#Параметры-общие-для-различных-стратегий).  
+* Значение опций "**Skin**" "**Use Array**" находятся в в соответсвующем [разделе](Стратегии-Общее-описание-панели-CAM-operation-setup#Параметры-общие-для-различных-стратегий).  
 

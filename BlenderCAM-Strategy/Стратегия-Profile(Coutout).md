@@ -14,5 +14,5 @@
 (for cutout operation, places automatically bridges by the rules set by options that will appear after  
 this is enabled: width, height, minimum per curve, distance.)  
 * **Autogenerate Bridges**  Кнопка/Button
-* Значение опций "**Skin**" "**Use Array**" находятся в в соответсвующем [разделе](#Параметры-общие-для-различных-стратегий).  
+* Значение опций "**Skin**" "**Use Array**" находятся в в соответсвующем [разделе](Стратегии-Общее-описание-панели-CAM-operation-setup#Параметры-общие-для-различных-стратегий).  
 

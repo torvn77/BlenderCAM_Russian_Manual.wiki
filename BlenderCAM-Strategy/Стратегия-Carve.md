@@ -6,5 +6,5 @@
 (Decides how deep below the surface will go the carve operation
 Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area!  
 It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.)  
-* Значение опций "**distance along toolpaths**"  "**Skin**" "**Use Array**" находятся в в соответсвующем [разделе](#Параметры-общие-для-различных-стратегий).  
+* Значение опций "**distance along toolpaths**"  "**Skin**" "**Use Array**" находятся в в соответсвующем [разделе](Стратегии-Общее-описание-панели-CAM-operation-setup#Параметры-общие-для-различных-стратегий).  
 
