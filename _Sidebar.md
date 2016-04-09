@@ -1,8 +1,7 @@
 # [Введение](home)  
 ## Интефейс BlenderCAM  
-<ul>
-  <li>[Общее описание интерфейса](Общее-описание-интерфейса)</li>  
-</ul>
+  * [Общее описание интерфейса](Общее-описание-интерфейса)  
+
 ## Стратегии BlenderCam (перевод 80%)  
 * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
 * 2D стратегии  
@@ -40,6 +39,7 @@
   * Стратегия "Waterline"  
  [(3-Axis)](Стратегия-"Waterline"-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Waterline"-(-4-Axis-)) [(5-Axis)](Стратегия-"Waterline"-(-5-Axis-))</del>  
 * 4/5D стратегии
+
 ## анг Инструменты BlenderCAM  
   * [Общие сведения](Инструменты-BlenderCAM#Общие-сведения)
   * [View Tool Shelf](Инструменты-BlenderCAM#view-tool-shelf)  
@@ -49,6 +49,7 @@
   * [Add Overcuts](Инструменты-BlenderCAM#add-overcuts)  
   * [Silhouette Offset](Инструменты-BlenderCAM#silhouette-offset)  
   * [C-Remove Doubles](Инструменты-BlenderCAM#c-remove-doubles)  
+
 ## Описание секций  
   * [Создание мультиоперационных NC программ](Создание-мультиоперационных-nc-программ)  
  (**Секция** CAM chains)  
@@ -76,6 +77,7 @@
  (**Секция** Pack curves on sheet)  
   * заготовка, что там не понимаю[slice model to plywood sheets](slice-model-to-plywood-sheets)  
  (**Секция** Slice model to plywood sheets)   
+
 ## [Термины и концептуальное описание BlenderCAM](Термины-и-концептуальное-описание-BlenderCAM)  
 ## [Установка BlenderCAM](Установка-blendercam)  
 ## [Установка и настройка библиотеки OpenCAMLib](Установка и настройка библиотеки OpenCAMLib)  
