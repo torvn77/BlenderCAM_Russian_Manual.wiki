@@ -1,7 +1,7 @@
 # [Введение](home)   
 ## Интефейс BlenderCAM  
   * [Общее описание интерфейса](Общее-описание-интерфейса)  
-## Стратегии BlenderCam (перевод 80%)  
+## Стратегии BlenderCam (перевод 80%)   
 * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
 * 2D стратегии  
   * Стратегия "Drill"  
@@ -73,7 +73,8 @@
   * заготовка, что там не понимаю[pack curves on sheet](pack-curves-on-sheet)  
  (**Секция** Pack curves on sheet)  
   * заготовка, что там не понимаю[slice model to plywood sheets](slice-model-to-plywood-sheets)  
- (**Секция** Slice model to plywood sheets)  
-## [Термины и концептуальное описание BlenderCAM](Термины-и-концептуальное-описание-BlenderCAM)
-## [Установка BlenderCAM](Установка-blendercam)
-## [Установка и настройка библиотеки OpenCAMLib](Установка и настройка библиотеки OpenCAMLib)
+ (**Секция** Slice model to plywood sheets)   
+## [Термины и концептуальное описание BlenderCAM](Термины-и-концептуальное-описание-BlenderCAM)  
+## [Установка BlenderCAM](Установка-blendercam)  
+## [Установка и настройка библиотеки OpenCAMLib](Установка и настройка библиотеки OpenCAMLib)  
+
