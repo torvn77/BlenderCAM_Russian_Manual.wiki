@@ -8,7 +8,7 @@
 [(3-Axis)](Стратегия-"Drill-(-3-Axis-)) [(4-Axis)](Стратегия-"Drill-(-4-Axis-)) [(5-Axis)](Стратегия-"Drill-(-5-Axis-))
   * 3D Стратегии
     * Стратегия "Circles"  
-[(3-Axis)](Стратегия-"Circles"-(-3-Axis-))  [(4-Axis)](Стратегия-"Circles"-(-4-Axis-))  [(5-Axis)](Стратегия-"Circles"-(-5-Axis-))  
+[(3-Axis)](Стратегия-"Circles"-(-3-Axis-))  [(4-Axis)](Стратегия-"Circles"-(-4-Axis-))  [(5-Axis)](Стратегия-"Circles"-(-5-Axis-))
     * Стратегия "Block"   
 [(3-Axis)](Стратегия-"Block"-(-3-Axis-)) [(4-Axis)](Стратегия-"Block"-(-4-Axis-)) [(5-Axis)](Стратегия-"Block"-(-5-Axis-))
     * Стратегия "Carve"  
