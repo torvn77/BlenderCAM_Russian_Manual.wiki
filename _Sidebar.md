@@ -4,9 +4,9 @@
 * Стратегии BlenderCam (перевод 80%)  
   * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
   * Стратегия "Circles"  
-    * [(3-Axis)](Стратегия-"Circles"-(3-Axis))  
-    * [(3-Axis)](Стратегия-"Circles"-(3-Axis))  
-    * [(3-Axis)](Стратегия-"Circles"-(3-Axis))  
+    * [(3-Axis)](Стратегия-"Circles"-(-3-Axis-))  
+    * [(4-Axis)](Стратегия-"Circles"-(-3-Axis-))  
+    * [(5-Axis)](Стратегия-"Circles"-(-3-Axis-))  
   * [Стратегия "Block"](Стратегия-"Block")  
   * [Стратегия "Carve"](Стратегия-"Carve")  
   * [Стратегия "Crazy path"](Стратегия-"Crazy-path")  
