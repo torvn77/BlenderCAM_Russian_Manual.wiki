@@ -4,7 +4,7 @@
 * Стратегии BlenderCam (перевод 80%)  
   * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
   * 2D стратегии
-    * Стратегия "Drill"  
+    ### Стратегия "Drill"  
  [(3-Axis)](Стратегия-"Drill-(-3-Axis-)) [(4-Axis)](Стратегия-"Drill-(-4-Axis-)) [(5-Axis)](Стратегия-"Drill-(-5-Axis-))  
   * 3D Стратегии
     * Стратегия "Circles"  
