@@ -1,44 +1,44 @@
-* [Введение](home)   
-* Интефейс BlenderCAM  
+# [Введение](home)   
+## Интефейс BlenderCAM  
   * [Общее описание интерфейса](Общее-описание-интерфейса)  
-* Стратегии BlenderCam (перевод 80%)  
-  * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
-  * 2D стратегии  
-### Стратегия "Drill"  
+## Стратегии BlenderCam (перевод 80%)  
+* [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
+* 2D стратегии  
+  * Стратегия "Drill"  
  [(3-Axis)](Стратегия-"Drill-(-3-Axis-)) [(4-Axis)](Стратегия-"Drill-(-4-Axis-)) [(5-Axis)](Стратегия-"Drill-(-5-Axis-))  
-  * 3D Стратегии
-    * Стратегия "Circles"  
+* 3D Стратегии
+  * Стратегия "Circles"  
  [(3-Axis)](Стратегия-"Circles"-(-3-Axis-))  [(4-Axis)](Стратегия-"Circles"-(-4-Axis-))  [(5-Axis)](Стратегия-"Circles"-(-5-Axis-))  
-    * Стратегия "Block"   
+  * Стратегия "Block"   
  [(3-Axis)](Стратегия-"Block"-(-3-Axis-)) [(4-Axis)](Стратегия-"Block"-(-4-Axis-)) [(5-Axis)](Стратегия-"Block"-(-5-Axis-))
-    * Стратегия "Carve"  
+  * Стратегия "Carve"  
  [(3-Axis)](Стратегия-"Carve"-(-3-Axis-)) [(4-Axis)](Стратегия-"Carve"-(-4-Axis-)) [(5-Axis)](Стратегия-"Carve"-(-5-Axis-))
-    * Стратегия "Crazy path"  
+  * Стратегия "Crazy path"  
  [(3-Axis)](Стратегия-"Crazy-path"-(-3-Axis-)) [(4-Axis)](Стратегия-"Crazy-path"-(-4-Axis-)) [(5-Axis)](Стратегия-"Crazy-path"-(-5-Axis-))
-    * Стратегия "Cross"  
+  * Стратегия "Cross"  
  [(3-Axis)](Стратегия-"Cross"-(-3-Axis-)) [(4-Axis)](Стратегия-"Cross"-(-4-Axis-)) [(5-Axis)](Стратегия-"Cross"-(-5-Axis-))
-    * Стратегия "Curve to path"   
+  * Стратегия "Curve to path"   
  [(3-Axis)](Стратегия-"Curve-to-Patch"-(-3-Axis-)) [(4-Axis)](Стратегия-"Curve-to-Patch"-(-4-Axis-)) [(5-Axis)](Стратегия-"Curve-to-Patch"-(-5-Axis-))
-    * Стратегия "Outline fill"  
+  * Стратегия "Outline fill"  
  [(3-Axis)](Стратегия-"Outline-fill"-(-3-Axis-)) [(4-Axis)](Стратегия-"Outline-fill"-(-4-Axis-)) [(5-Axis)](Стратегия-"Outline-fill"-(-5-Axis-))
-    * Стратегия "Parallel"  
+  * Стратегия "Parallel"  
  [(3-Axis)](Стратегия-"Parallel"-(-3-Axis-)) [(4-Axis)](Стратегия-"Parallel"-(-4-Axis-)) [(5-Axis)](Стратегия-"Parallel"-(-5-Axis-))
-    * Стратегия "Pocket"  
+  * Стратегия "Pocket"  
  [(3-Axis)](Стратегия-"Pocket"-(-3-Axis-)) [(4-Axis)](Стратегия-"Pocket"-(-4-Axis-)) [(5-Axis)](Стратегия-"Pocket"-(-5-Axis-))
-    * Стратегия "Profile(Cutout)"  
+  * Стратегия "Profile(Cutout)"  
  [(3-Axis)](Стратегия-"Profile(Coutout)-(-3-Axis-)) [(4-Axis)](Стратегия-"Profile(Coutout)"-(-4-Axis-)) [(5-Axis)](Стратегия-"Profile(Coutout)"-(-5-Axis-))
-    * Стратегия "Pencil"  
+  * Стратегия "Pencil"  
  [(3-Axis)](Стратегия-Pencil"-(-3-Axis-)) [(4-Axis)](Стратегия-Pencil"-(-4-Axis-)) [(5-Axis)](Стратегия-Pencil"-(-5-Axis-))
-    * Стратегия "Projected curve"  
+  * Стратегия "Projected curve"  
  [(3-Axis)](Стратегия-"Projected-curve"-(-3-Axis-)) [(4-Axis)](Стратегия-"Projected-curve"-(-4-Axis-)) [(5-Axis)](Стратегия-"Projected-curve"-(-5-Axis-))
-    * Стратегия "Spiral"  
+  * Стратегия "Spiral"  
  [(3-Axis)](Стратегия-"Spiral"-(-3-Axis-)) [(4-Axis)](Стратегия-"Spiral"-(-4-Axis-)) [(5-Axis)](Стратегия-"Spiral"-(-5-Axis-))
-    * Стратегия "Medial axis"  
+  * Стратегия "Medial axis"  
  [(3-Axis)](Стратегия-"Medial-axis"-(-3-Axis-)) [(4-Axis)](Стратегия-"Medial-axis"-(-4-Axis-)) [(5-Axis)](Стратегия-"Medial-axis"-(-5-Axis-))
-    * Стратегия "Waterline"  
+  * Стратегия "Waterline"  
  [(3-Axis)](Стратегия-"Waterline"-(-3-Axis-)) [(4-Axis)](Стратегия-"Waterline"-(-4-Axis-)) [(5-Axis)](Стратегия-"Waterline"-(-5-Axis-))
-  * 4/5D стратегии
-* анг Инструменты BlenderCAM  
+* 4/5D стратегии
+## анг Инструменты BlenderCAM  
   * [Общие сведения](Инструменты-BlenderCAM#Общие-сведения)
   * [View Tool Shelf](Инструменты-BlenderCAM#view-tool-shelf)  
   * [View Blendercam Tools](Инструменты-BlenderCAM#view-blendercam-tools)  
@@ -47,7 +47,7 @@
   * [Add Overcuts](Инструменты-BlenderCAM#add-overcuts)  
   * [Silhouette Offset](Инструменты-BlenderCAM#silhouette-offset)  
   * [C-Remove Doubles](Инструменты-BlenderCAM#c-remove-doubles)  
-* Описание секций  
+## Описание секций  
   * [Создание мультиоперационных NC программ](Создание-мультиоперационных-nc-программ)  
  (**Секция** CAM chains)  
   * [Создание операций и их вывод в файлы NC программ](Создание-операций-и-их-вывод-в-файлы-NC-программ)  
@@ -74,6 +74,6 @@
  (**Секция** Pack curves on sheet)  
   * заготовка, что там не понимаю[slice model to plywood sheets](slice-model-to-plywood-sheets)  
  (**Секция** Slice model to plywood sheets)  
-* [Термины и концептуальное описание BlenderCAM](Термины-и-концептуальное-описание-BlenderCAM)
-* [Установка BlenderCAM](Установка-blendercam)
-* [Установка и настройка библиотеки OpenCAMLib](Установка и настройка библиотеки OpenCAMLib)
+## [Термины и концептуальное описание BlenderCAM](Термины-и-концептуальное-описание-BlenderCAM)
+## [Установка BlenderCAM](Установка-blendercam)
+## [Установка и настройка библиотеки OpenCAMLib](Установка и настройка библиотеки OpenCAMLib)
