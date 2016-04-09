@@ -5,7 +5,7 @@
 * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
 * 2D стратегии  
   * Стратегия "Drill"  
- [(3-Axis)](Стратегия-"Drill-(-3-Axis-)) [(4-Axis)](Стратегия-"Drill-(-4-Axis-)) [(5-Axis)](Стратегия-"Drill-(-5-Axis-))  
+ [(3-Axis)](Стратегия-"Drill-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Drill-(-4-Axis-)) [(5-Axis)](Стратегия-"Drill-(-5-Axis-))</del>  
 * 3D Стратегии
   * Стратегия "Circles"  
  [(3-Axis)](Стратегия-"Circles"-(-3-Axis-))  [(4-Axis)](Стратегия-"Circles"-(-4-Axis-))  [(5-Axis)](Стратегия-"Circles"-(-5-Axis-))  
