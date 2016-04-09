@@ -20,23 +20,23 @@
     * Стратегия "Curve to path"   
       * [(3-Axis)](Стратегия-"Curve-to-Patch"-(-3-Axis-)) [(4-Axis)](Стратегия-"Curve-to-Patch"-(-4-Axis-)) [(5-Axis)](Стратегия-"Curve-to-Patch"-(-5-Axis-))
     * Стратегия "Outline fill"  
-      * [(3-Axis)](Стратегия-"Outline-fill"-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-"Outline-fill"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-"Outline-fill"-(-3-Axis-)) [(4-Axis)](Стратегия-"Outline-fill"-(-4-Axis-)) [(5-Axis)](Стратегия-"Outline-fill"-(-5-Axis-))
     * Стратегия "Parallel"  
-      * [(3-Axis)](Стратегия-"Parallel"-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-"Parallel"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-"Parallel"-(-3-Axis-)) [(4-Axis)](Стратегия-"Parallel"-(-4-Axis-)) [(5-Axis)](Стратегия-"Parallel"-(-5-Axis-))
     * Стратегия "Pocket"  
-      * [(3-Axis)](Стратегия-"Pocket"-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-"Pocket"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-"Pocket"-(-3-Axis-)) [(4-Axis)](Стратегия-"Pocket"-(-4-Axis-)) [(5-Axis)](Стратегия-"Pocket"-(-5-Axis-))
     * Стратегия "Profile(Cutout)"  
-      * [(3-Axis)](Стратегия-"Profile(Coutout)-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-"Profile(Coutout)"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-"Profile(Coutout)-(-3-Axis-)) [(4-Axis)](Стратегия-"Profile(Coutout)"-(-4-Axis-)) [(5-Axis)](Стратегия-"Profile(Coutout)"-(-5-Axis-))
     * Стратегия "Pencil"  
-      * [(3-Axis)](Стратегия-Pencil"-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-Pencil"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-Pencil"-(-3-Axis-)) [(4-Axis)](Стратегия-Pencil"-(-4-Axis-)) [(5-Axis)](Стратегия-Pencil"-(-5-Axis-))
     * Стратегия "Projected curve"  
-      * [(3-Axis)](Стратегия-"Projected-curve"-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-"Projected-curve"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-"Projected-curve"-(-3-Axis-)) [(4-Axis)](Стратегия-"Projected-curve"-(-4-Axis-)) [(5-Axis)](Стратегия-"Projected-curve"-(-5-Axis-))
     * Стратегия "Spiral"  
-      * [(3-Axis)](Стратегия-"Spiral"-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-"Spiral"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-"Spiral"-(-3-Axis-)) [(4-Axis)](Стратегия-"Spiral"-(-4-Axis-)) [(5-Axis)](Стратегия-"Spiral"-(-5-Axis-))
     * Стратегия "Medial axis"  
-      * [(3-Axis)](Стратегия-"Medial-axis"-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-"Medial-axis"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-"Medial-axis"-(-3-Axis-)) [(4-Axis)](Стратегия-"Medial-axis"-(-4-Axis-)) [(5-Axis)](Стратегия-"Medial-axis"-(-5-Axis-))
     * Стратегия "Waterline"  
-      * [(3-Axis)](Стратегия-"Waterline"-(-3-Axis-)) [(4-Axis)](-(-4-Axis-)) [(5-Axis)](Стратегия-"Waterline"-(-5-Axis-))
+      * [(3-Axis)](Стратегия-"Waterline"-(-3-Axis-)) [(4-Axis)](Стратегия-"Waterline"-(-4-Axis-)) [(5-Axis)](Стратегия-"Waterline"-(-5-Axis-))
   * 4/5D стратегии
 * анг Инструменты BlenderCAM  
   * [Общие сведения](Инструменты-BlenderCAM#Общие-сведения)
