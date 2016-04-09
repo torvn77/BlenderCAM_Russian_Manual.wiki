@@ -27,7 +27,7 @@
   * Стратегия "Pocket"  
  [(3-Axis)](Стратегия-"Pocket"-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Pocket"-(-4-Axis-)) [(5-Axis)](Стратегия-"Pocket"-(-5-Axis-))</del>  
   * Стратегия "Profile(Cutout)"  
- [(3-Axis)](Стратегия-"Profile(Coutout)-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Profile(Coutout)"-(-4-Axis-)) [(5-Axis)](Стратегия-"Profile(Coutout)"-(-5-Axis-))</del>  
+ [(3-Axis)](Стратегия-"Profile(Coutout)"-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Profile(Coutout)"-(-4-Axis-)) [(5-Axis)](Стратегия-"Profile(Coutout)"-(-5-Axis-))</del>  
   * Стратегия "Pencil"  
  [(3-Axis)](Стратегия-"Pencil"-(-3-Axis-)) <del>[(4-Axis)](Стратегия-Pencil"-(-4-Axis-)) [(5-Axis)](Стратегия-Pencil"-(-5-Axis-))</del>  
   * Стратегия "Projected curve"  
