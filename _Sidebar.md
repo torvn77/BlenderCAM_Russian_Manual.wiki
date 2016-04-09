@@ -6,7 +6,7 @@
 * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
 * 2D стратегии  
   * Стратегия "Drill"  
- [(3-Axis)](Стратегия-"Drill-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Drill-(-4-Axis-)) [(5-Axis)](Стратегия-"Drill-(-5-Axis-))</del>  
+ [(3-Axis)](Стратегия-"Drill"-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Drill"-(-4-Axis-)) [(5-Axis)](Стратегия-"Drill"-(-5-Axis-))</del>  
 * 3D Стратегии
   * Стратегия "Circles"  
  [(3-Axis)](Стратегия-"Circles"-(-3-Axis-))  <del>[(4-Axis)](Стратегия-"Circles"-(-4-Axis-))  [(5-Axis)](Стратегия-"Circles"-(-5-Axis-))</del>   
@@ -29,7 +29,7 @@
   * Стратегия "Profile(Cutout)"  
  [(3-Axis)](Стратегия-"Profile(Coutout)-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Profile(Coutout)"-(-4-Axis-)) [(5-Axis)](Стратегия-"Profile(Coutout)"-(-5-Axis-))</del>  
   * Стратегия "Pencil"  
- [(3-Axis)](Стратегия-Pencil"-(-3-Axis-)) <del>[(4-Axis)](Стратегия-Pencil"-(-4-Axis-)) [(5-Axis)](Стратегия-Pencil"-(-5-Axis-))</del>  
+ [(3-Axis)](Стратегия-"Pencil"-(-3-Axis-)) <del>[(4-Axis)](Стратегия-Pencil"-(-4-Axis-)) [(5-Axis)](Стратегия-Pencil"-(-5-Axis-))</del>  
   * Стратегия "Projected curve"  
  [(3-Axis)](Стратегия-"Projected-curve"-(-3-Axis-)) <del>[(4-Axis)](Стратегия-"Projected-curve"-(-4-Axis-)) [(5-Axis)](Стратегия-"Projected-curve"-(-5-Axis-))</del>  
   * Стратегия "Spiral"  
