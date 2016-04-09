@@ -6,7 +6,7 @@ yandex транслейта, правленного яндехтранслейт
 ***
 ## Возможности BlenderCAM
 * Several milling strategies for 2D and 3D
-* Стратегии для работы с кривыми : ball, flat, v-carve with various angles, user definable
+* Cutter types: ball, flat, v-carve with various angles, user definable
 * work with 3d data or depth images
 * Layers and skin for roughing.
 * Inverse milling 
